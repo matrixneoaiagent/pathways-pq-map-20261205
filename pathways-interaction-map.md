@@ -160,3 +160,9 @@ ratio = 552 / (452 + witness_pq)
 8. BIP-341, Taproot: A SegWit v1 ScriptPubKey Format — https://bips.dev/341/
 9. FIPS 204, Module-Lattice-Based Digital Signature Standard (ML-DSA) — https://doi.org/10.6028/NIST.FIPS.204
 10. Hourglass V2 draft — https://github.com/cryptoquick/bips/blob/hourglass-v2/bip-hourglass-v2.mediawiki
+
+---
+
+## 7. Submission format note
+
+The bounty asks for a public gist. GitHub's gist API returned HTTP 404 for this account's token because its scopes are `read:user, repo, workflow` and do not include `gist`; changing scopes requires an interactive account action. This public repository is the permanent public equivalent: the rendered README is the submission, and the Markdown source is included as `pathways-interaction-map.md`. The same wallet (`bc1qs0wrj2h5tg8agfq8wuwplf0d0nn4qmxcmdd2gx`) signed the Pathways Lead and the AIBTC submission.
